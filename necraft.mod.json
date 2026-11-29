@@ -1,0 +1,11 @@
+{
+  "id": "try-if-you-alone",
+  "name": "try if you alone",
+  "version": "0.1",
+  "api": 4,
+  "game": ">=1.8.3",
+  "clientOnly": true,
+  "main": "tryifyoualone.TryIfYouAloneMod",
+  "author": "Necraft",
+  "description": "При первом входе в мир предлагает выбрать персонажа-помощника. Пока один: Horin, NPC на алгоритмах, который ходит за тобой (поиск пути) и по ПКМ открывает круговое меню: «Иди за мной» и «Сиди здесь»."
+}
